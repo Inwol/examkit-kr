@@ -1,0 +1,28 @@
+{
+  "name": "examkit-kr",
+  "version": "0.1.0",
+  "description": "Korean exam platform with question banks, automatic scoring and reviewed regrading",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Inwol/examkit-kr.git"
+  },
+  "engines": {
+    "node": ">=24.12"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/server.js --demo",
+    "test": "node --test test/*.test.js",
+    "test:ui": "node test/browser.js"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "fast-xml-parser": "5.12.1"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}
